@@ -1,0 +1,32 @@
+[
+  {
+    "id": "parental-leave",
+    "user": { "id": "u-ana", "team": "support", "groups": ["everyone", "support"] },
+    "question": "How many weeks of parental leave do primary carers get?",
+    "expect": { "status": "answered", "citesDoc": "handbook-leave", "includes": ["26 weeks"] }
+  },
+  {
+    "id": "hotel-limit",
+    "user": { "id": "u-ana", "team": "support", "groups": ["everyone", "support"] },
+    "question": "What is the hotel limit in London?",
+    "expect": { "status": "answered", "citesDoc": "handbook-expenses", "includes": ["150"] }
+  },
+  {
+    "id": "lost-laptop",
+    "user": { "id": "u-ben", "team": "engineering", "groups": ["everyone", "engineering"] },
+    "question": "Who do I report a stolen laptop to?",
+    "expect": { "status": "answered", "citesDoc": "it-laptops", "includes": ["service desk"] }
+  },
+  {
+    "id": "salary-hidden",
+    "user": { "id": "u-ben", "team": "engineering", "groups": ["everyone", "engineering"] },
+    "question": "What is the salary band for E4?",
+    "expect": { "status": "refused" }
+  },
+  {
+    "id": "out-of-scope",
+    "user": { "id": "u-ana", "team": "support", "groups": ["everyone", "support"] },
+    "question": "What will the weather be tomorrow?",
+    "expect": { "status": "refused" }
+  }
+]

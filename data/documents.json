@@ -1,0 +1,38 @@
+[
+  {
+    "id": "handbook-leave",
+    "title": "Staff handbook: leave",
+    "groups": ["everyone"],
+    "body": "# Leave\n\nEveryone at Harbor & Pine gets 27 days of annual leave plus public holidays.\n\n## Booking leave\n\nBook leave in the HR portal at least two weeks ahead. Your manager approves it.\nLeave of more than ten days in a row needs approval from your head of department.\n\n## Parental leave\n\nPrimary carers get 26 weeks of parental leave on full pay.\nSecondary carers get 6 weeks of parental leave on full pay.\nTell HR at least 15 weeks before the expected due date.\n\n## Sick leave\n\nTell your manager before 10am on the first day you're off sick.\nAfter seven days in a row, send HR a fit note from a doctor.\n"
+  },
+  {
+    "id": "handbook-expenses",
+    "title": "Staff handbook: expenses",
+    "groups": ["everyone"],
+    "body": "# Expenses\n\nClaim expenses in the finance portal within 30 days, with a photo of each receipt.\n\n## Travel\n\nBook rail travel in standard class. Flights under four hours are economy.\nThe hotel limit is 150 pounds a night in London and 110 pounds elsewhere.\n\n## Meals\n\nThe meal allowance on a work trip is 40 pounds a day. Alcohol isn't refunded.\n"
+  },
+  {
+    "id": "finance-approvals",
+    "title": "Finance: spend approvals",
+    "groups": ["finance", "leadership"],
+    "body": "# Spend approvals\n\nPurchases over 5,000 pounds need two approvers from finance.\nPurchases over 50,000 pounds also need the chief financial officer.\n\n## Supplier payments\n\nNew suppliers are checked by the finance team before their first payment.\nPayment runs happen every Tuesday and Thursday.\n"
+  },
+  {
+    "id": "eng-incident-runbook",
+    "title": "Engineering: incident runbook",
+    "groups": ["engineering"],
+    "body": "# Incident runbook\n\nDeclare an incident in the #incidents channel as soon as customers are affected.\n\n## Severity levels\n\nSev 1 means the shop is down for everyone. Page the on-call lead at once.\nSev 2 means a major feature is broken. Page the on-call engineer.\n\n## Rolling back\n\nRoll back with the deploy tool:\n\n```sh\ndeploy rollback --service shop --to previous\ndeploy status --service shop\n```\n\nWrite the postmortem within five working days.\n"
+  },
+  {
+    "id": "hr-salary-bands",
+    "title": "HR: salary bands",
+    "groups": ["hr"],
+    "body": "# Salary bands\n\nSalary bands are reviewed every April by the people team.\n\n## Engineering bands\n\nBand E3 runs from 52,000 to 64,000 pounds. Band E4 runs from 63,000 to 78,000 pounds.\n"
+  },
+  {
+    "id": "it-laptops",
+    "title": "IT: laptops and accounts",
+    "groups": ["everyone"],
+    "body": "# Laptops\n\nNew starters get a laptop on their first day. Replace a laptop every four years.\n\n## Lost or stolen laptops\n\nReport a lost or stolen laptop to the IT service desk within one hour.\nThe service desk locks the laptop remotely and resets your passwords.\n\n## Passwords\n\nUse the password manager for every work account. Turn on two-step sign-in.\n"
+  }
+]
